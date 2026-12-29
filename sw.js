@@ -1,6 +1,6 @@
 // Offline-Dienst: App-Dateien und Rechenkern bleiben auf dem Gerät.
 // Bei Änderungen an der App FASSUNG erhöhen (tests/app_test.mjs prüft, dass alle Dateien in der Liste stehen).
-const FASSUNG = "1.1.2";
+const FASSUNG = "1.1.3";
 const APP = "app-" + FASSUNG, KERN = "kern-0.29.0";
 const DATEIEN = [
   "./", "index.html", "manifest.webmanifest", "css/design.css", "css/app.css",
