@@ -2,7 +2,7 @@
 // Werte und Regeln stammen aus der Projekt-Dokumentation (Kurzguide Fotos, Kalibrier-Plan, Fehleranalyse).
 
 export const APP_NAME = "ChArUco Messung";
-export const FASSUNG = "1.1.3";
+export const FASSUNG = "1.1.4";
 
 /** Werkzeuge: Name, Symbol, Anzahl Punkte und Anleitung je Punkt. Neues Werkzeug = neuer Eintrag. */
 export const WERKZEUGE = {
