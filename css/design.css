@@ -1,0 +1,43 @@
+/* ============================================================
+   DESIGN: Alle Farben, Abstände und Schriften der App stehen hier.
+   Wer das Aussehen ändern will, ändert nur diese Datei.
+   ============================================================ */
+:root {
+  /* Flächen, von hinten nach vorn */
+  --grund: #0b0b0d;
+  --flaeche: #161618;
+  --flaeche-2: #1f1f22;
+  --flaeche-3: #2c2c30;
+  --linie: #2b2b30;
+
+  /* Schrift */
+  --text: #f4f4f6;
+  --text-2: #a8a8b0;
+  --text-3: #868690;
+
+  /* Akzent = Weiß. Farbe nur, wenn sie etwas bedeutet. */
+  --akzent: #ffffff;
+  --akzent-text: #0b0b0d;
+  --gut: #34c971;            /* annehmen, in Ordnung */
+  --schlecht: #ff5147;       /* ablehnen, löschen, Fehler */
+  --achtung: #f4b740;        /* geht, aber besser möglich */
+  --gut-text: #06230f;
+  --schlecht-text: #2b0503;
+
+  /* Form */
+  --rund-s: 10px;
+  --rund-m: 16px;
+  --rund-l: 24px;
+  --rund-voll: 999px;
+  --rand: 16px;              /* Abstand zum Bildschirmrand */
+  --tipp: 48px;              /* kleinste Größe einer Tippfläche */
+
+  /* Schriftarten */
+  --schrift: system-ui, -apple-system, "SamsungOne", Roboto, "Segoe UI", sans-serif;
+  --mono: ui-monospace, "Roboto Mono", "SF Mono", Consolas, monospace;
+
+  --schatten: 0 12px 40px rgba(0, 0, 0, .55);
+  --dauer: .22s;
+  --oben: env(safe-area-inset-top, 0px);
+  --unten: env(safe-area-inset-bottom, 0px);
+}
