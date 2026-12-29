@@ -1,33 +1,25 @@
-# ChArUco Messung App
+# ChArUco Messung Prototyp-App
 
-Möbel mit dem Handy messen: gedruckte ChArUco-Boards auf den Boden legen, Foto machen, Ecken wählen. Die App zeigt Breite, Tiefe und Höhe.
+Die App ist ein Forschungsprototyp und im Forschungsprojekt **Digitale Werkstatt** entstanden. Die Programmierung erfolgte mit Hilfe von Anthropic Claude Code.
 
 ## Installation: (Android, Chrome)
 
 1. Den Link (https://benscuu.github.io/charuco-messung) in **Chrome** öffnen.
 2. Warten, bis Download abgeschlossen ist (einmalig ~26 MB).
-3. Oben rechts auf die **drei Punkte** tippen, dann auf **Installieren und Verknüpfung erstellen**.
-4. Die App über das neue Symbol starten. Sie läuft jetzt offline.
+3. Oben rechts auf die **drei Punkte** tippen, dann auf **Installieren und Verknüpfung erstellen** und dann auf **Installieren**.
+4. Die App über das neue Symbol starten. Sie läuft jetzt auch offline.
 
-## Vorbereitung:
+## Vorbereitung: (Hinweise/Anleitungen in der App)
 
 1. **Boards drucken:** Board A und B auf A4, Größe 100 %.
 2. **Druckgröße prüfen:** Alle 5 Felder nebeneinander sind zusammen 290 mm breit.
-3. **Kamera kalibrieren:** einmal pro Handy, etwa 15 Minuten.
+3. **Kamera kalibrieren:** einmal pro Handy, etwa 10 Minuten.
 
-Die App führt durch alle drei Schritte.
-
-## Datenschutz:
+## Hinweise:
 
 - Fotos und Maße bleiben auf dem Handy, nichts wird hochgeladen.
-- Wer in Chrome die Websitedaten löscht, löscht auch die Messungen. Wichtiges sollte daher vorher als Bild oder PDF gespeichert werden.
+- Wenn in Chrome die Websitedaten gelöscht werden, entfernt es auch die Messungs-Historie und Kalibrierungen. Wichtiges sollte daher vorher exportiert werden.
 - Getestet wurde die App auf dem Samsung Galaxy S25.
-
-## Über das Projekt:
-
-Die App ist im Forschungsprojekt **Digitale Werkstatt** entstanden. Sie wurde mit Hilfe von [Claude Code](https://claude.com/claude-code) programmiert.
-
-Sie ist ein Forschungsprototyp. Alle Maße sind ohne Gewähr.
 
 ## Verwendete Software:
 
